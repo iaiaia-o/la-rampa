@@ -133,6 +133,12 @@
       color: #333;
       font-size: var(--fs-lead);
     }
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
     .btn {
       display: inline-block; padding: 12px 24px; border: 1px solid var(--ink); color: var(--ink); background: transparent;
       font-size:.9rem; font-weight: 500; letter-spacing:.06em; text-decoration:none; transition:.25s ease; border-radius:12px;
@@ -217,7 +223,17 @@
             Eres una de las 16 almas curiosas y juguetonas <br> Recuerda: 13 de diciembre, domingo, 12:00 horas <br> La Rampa <br> C/Guadarrama 31, Segovia (polígono del Cerro) <br>
 ¡Gracias por participar!
         </p>
-       
+        <p style="font-weight: 500; margin-bottom: 1.2rem;">
+            Es necesario apuntarse previamente: es un evento exclusivo para 16 almas juguetonas.
+        </p>
+        <div class="btn-group">
+          <a class="btn primary" href="mailto:2013creadores@gmail.com?subject=Inscripci%C3%B3n%20El%20Dado%20Cabr%C3%B3n%20-%2013%20de%20diciembre&body=Soy%20_____%20y%20me%20apunto%20a%20participar%20en%20El%20Dado%20Cabr%C3%B3n%20del%20d%C3%ADa%2013%20de%20diciembre%2C%20domingo.">
+              Apuntarme al evento
+          </a>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=La+Rampa+Calle+Guadarrama+31+Segovia" target="_blank" rel="noopener noreferrer">
+              Ver ubicación en Google Maps
+          </a>
+        </div>
     </div>
   </section>
   <script>
@@ -240,3 +256,4 @@
   </script>
 </body>
 </html>
+
